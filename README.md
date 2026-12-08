@@ -94,7 +94,6 @@ python3 scripts/plot_final.py
 ## Documentation & Reports
 
 - **Final Report:** [report/report.md](report/report.md)
-- **Viva Preparation Guide (20 Questions & Answers):** [report/viva_notes.md](report/viva_notes.md)
 - **Detailed Performance Analysis:** [docs/results_analysis.md](docs/results_analysis.md)
 - **Architectural Specifications:**
   - Contract & Boundary Rules: [docs/DECISIONS.md](docs/DECISIONS.md)
